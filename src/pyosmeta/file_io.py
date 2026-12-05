@@ -134,6 +134,8 @@ def export_yaml(filename: Union[str, Path], data_list: list):
         # Create YAML object with RoundTripDumper to keep key order intact
         yaml = ruamel.yaml.YAML(typ="rt")
         yaml.default_flow_style = False
+        # Never hard-wrap long strings (e.g. bios): wrapping leaves trailing spaces
+        yaml.width = 2**31 - 1
         # Set the indent parameter to 2 for the yaml output
         yaml.indent(mapping=4, sequence=4, offset=2)
         yaml.dump(data_list, file)
