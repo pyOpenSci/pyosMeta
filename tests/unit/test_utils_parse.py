@@ -19,6 +19,8 @@ from pyosmeta.utils_parse import parse_user_names
             ReviewUser(name="Test user 3", github_username="test3user"),
         ),
         ("@test4user", ReviewUser(name="", github_username="test4user")),
+        ("TBD", None),
+        ("n/a", None),
     ],
 )
 def test_parse_user_names(name, expected_result):

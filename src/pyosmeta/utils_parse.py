@@ -30,6 +30,9 @@ def parse_user_names(username: str) -> ReviewUser | None:
     3. @Github_handle
 
     """
+    # the issue template pre-fills roles with "TBD"; that is not a user
+    if clean_name(username).lower() in ("tbd", "n/a", "none"):
+        return None
     names = username.split("@", 1)
     names = [x for x in names if len(x) > 0]
 

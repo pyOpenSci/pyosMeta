@@ -7,6 +7,7 @@ See [GitHub releases](https://github.com/pyOpenSci/pyosMeta/releases) page for a
 ## [Unreleased]
 
 * Fix: make sure emeritus positions are updated in the workflow including triage (@lwasser)
+* Fix: treat `TBD` / `n/a` in review issue role fields (reviewers, editor, EiC) as unset instead of as a GitHub username (#412, #386)
 
 [v1.8.1] - 2026-08-25
 
