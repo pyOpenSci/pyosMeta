@@ -6,7 +6,7 @@ See [GitHub releases](https://github.com/pyOpenSci/pyosMeta/releases) page for a
 
 ## [Unreleased]
 
-* Fix: keep contributors from all repositories in a contribution category and deduplicate GitHub logins case-insensitively.
+* Fix: keep contributors from all repositories that share a contribution category. Previously only the last repository's list was kept (@CAOShurong)
 * Fix: make sure emeritus positions are updated in the workflow including triage (@lwasser)
 
 [v1.8.1] - 2026-08-25

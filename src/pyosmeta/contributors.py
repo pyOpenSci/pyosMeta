@@ -136,6 +136,7 @@ class ProcessContributors:
 
         Returns
         -------
+        dict
             Contribution types mapped to unique, lowercase logins across all
             repositories, in first-seen order.
         """

@@ -83,7 +83,7 @@ def test_combine_json_data(mock_process_json_file, process_contributors):
 
 
 @patch.object(ProcessContributors, "load_json")
-def test_combine_json_data_merges_contributors_by_case(
+def test_combine_json_data_merges_repos_in_same_category(
     mock_load_json, github_api_mock
 ):
     paths = create_paths(["pyosMeta", "metrics", "lessons"])
