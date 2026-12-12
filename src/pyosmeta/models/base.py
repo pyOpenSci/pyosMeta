@@ -7,6 +7,7 @@ import re
 from datetime import datetime
 from enum import Enum
 from typing import Any, Optional, Set, Union
+from urllib.parse import urlparse
 
 from pydantic import (
     AliasChoices,
@@ -54,16 +55,22 @@ class RepositoryHost(str, Enum):
         RepositoryHost
             The corresponding RepositoryHost enum value.
         """
-        if "github.com" in url:
-            return cls.github
-        elif "gitlab.com" in url:
-            return cls.gitlab
-        elif "codeberg.org" in url:
-            return cls.codeberg
-        elif "bitbucket.org" in url:
-            return cls.bitbucket
-        else:
-            return cls.other
+        # Parse the URL and compare the hostname instead searching for
+        # substrings.
+        if "://" not in url:
+            url = "//" + url
+        host = (urlparse(url).hostname or "").lower()
+
+        hosts = {
+            "github.com": cls.github,
+            "gitlab.com": cls.gitlab,
+            "codeberg.org": cls.codeberg,
+            "bitbucket.org": cls.bitbucket,
+        }
+        for domain, repo_host in hosts.items():
+            if host == domain or host.endswith("." + domain):
+                return repo_host
+        return cls.other
 
     def parse_url(self, url: str) -> tuple[str, str]:
         """Parse the URL to extract the repository host name.
