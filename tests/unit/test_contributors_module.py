@@ -82,6 +82,24 @@ def test_combine_json_data(mock_process_json_file, process_contributors):
     assert combined_data == {"type1": ["user1"], "type2": ["user2"]}
 
 
+@patch.object(ProcessContributors, "load_json")
+def test_combine_json_data_merges_repos_in_same_category(
+    mock_load_json, github_api_mock
+):
+    paths = create_paths(["pyosMeta", "metrics", "lessons"])
+    mock_load_json.side_effect = [
+        {"contributors": [{"login": "ResearcherA"}, {"login": "SharedUser"}]},
+        {"contributors": [{"login": "shareduser"}, {"login": "ResearcherB"}]},
+        {"contributors": [{"login": "SHAREDUSER"}]},
+    ]
+    processor = ProcessContributors(github_api_mock, paths)
+
+    assert processor.combine_json_data() == {
+        "code-contrib": ["researchera", "shareduser", "researcherb"],
+        "open-education": ["shareduser"],
+    }
+
+
 def test_return_user_info(process_contributors, github_api_mock):
     github_api_mock.get_user_info.return_value = {
         "name": "Test User",

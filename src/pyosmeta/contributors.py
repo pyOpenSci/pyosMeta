@@ -136,8 +136,9 @@ class ProcessContributors:
 
         Returns
         -------
-            Dictionary containing json data for all contributors across
-            the website
+        dict
+            Contribution types mapped to unique, lowercase logins across all
+            repositories, in first-seen order.
         """
         # Create an empty dictionary to hold the combined data
         combined_data = {}
@@ -146,12 +147,15 @@ class ProcessContributors:
             # Process the JSON file and add the data to the combined dictionary
             try:
                 key, users = self.process_json_file(json_file)
-                combined_data[key] = users
+                combined_data.setdefault(key, []).extend(users)
             except Exception:
                 logger.error(
                     f"Oops - can't process: {json_file}", exc_info=True
                 )
-        return combined_data
+        return {
+            key: list(dict.fromkeys(users))
+            for key, users in combined_data.items()
+        }
 
     def return_user_info(
         self, gh_handle: str, name: Optional[str] = None
