@@ -8,6 +8,7 @@ See [GitHub releases](https://github.com/pyOpenSci/pyosMeta/releases) page for a
 
 * Fix: keep contributors from all repositories that share a contribution category. Previously only the last repository's list was kept (@CAOShurong)
 * Fix: make sure emeritus positions are updated in the workflow including triage (@lwasser)
+* Fix: do not hard-wrap long contributor bios when writing YAML, which left trailing whitespace (#411)
 
 [v1.8.1] - 2026-08-25
 
