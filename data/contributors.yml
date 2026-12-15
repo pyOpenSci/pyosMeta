@@ -64,6 +64,7 @@
   website: https://karencranston.ca/
   board: true
   contributor_type:
+    - community
     - leadership
     - package-guide
   packages_eic:
@@ -119,6 +120,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - leadership
     - web-contrib
   packages_eic:
@@ -271,6 +273,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - community
     - leadership
     - package-guide
@@ -922,6 +925,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - package-guide
     - peer-review-guide
     - web-contrib
@@ -1033,6 +1037,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - contributor
     - editor
     - eic
@@ -1041,7 +1046,10 @@
     - peer-review-guide
     - reviewer
   packages_eic:
+    - dfcosmic
+    - dsigma
     - earthaccess
+    - purgedcv
     - weitsicht
   packages_editor:
     - earthaccess
@@ -1749,6 +1757,7 @@
   website: https://jon-e.net
   board: false
   contributor_type:
+    - code-contrib
     - community
     - editor
     - eic
@@ -3076,13 +3085,13 @@
 - name: C. Titus Brown
   github_username: ctb
   github_image_id: 51016
-  title: Editor
+  title:
   sort: 2
   bio: Prof at UC Davis. Blogs at http://ivory.idyll.org/blog/ and tweets at
       https://twitter.com/ctitusbrown.
   organization: University of California, Davis
   date_added: '2023-04-18'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -3473,6 +3482,7 @@
     - code-contrib
     - community
     - metrics-contrib
+    - package-guide
     - web-contrib
   packages_eic:
   packages_editor:
@@ -3768,6 +3778,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - community
     - guidebook-contrib
     - maintainer
@@ -3842,6 +3853,7 @@
   packages_eic:
   packages_editor:
     - astrodata
+    - dfcosmic
     - galfitools
     - martini
     - milespy
@@ -3950,6 +3962,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - web-contrib
   packages_eic:
   packages_editor:
@@ -5294,6 +5307,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - editor
     - eic
     - peer-review
@@ -6013,6 +6027,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - editor
     - peer-review
     - peer-review-guide
@@ -6044,6 +6059,7 @@
   website: https://webknjaz.me
   board: false
   contributor_type:
+    - code-contrib
     - community
     - package-guide
   packages_eic:
@@ -6680,6 +6696,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - package-guide
   packages_eic:
   packages_editor:
@@ -6814,6 +6831,7 @@
   website: https://ffy00.github.io/
   board: false
   contributor_type:
+    - community
     - peer-review-guide
     - web-contrib
   packages_eic:
@@ -6841,6 +6859,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - community
     - package-guide
     - web-contrib
@@ -7576,12 +7595,15 @@
     - editor
     - package-guide
     - peer-review
+    - reviewer
     - web-contrib
   packages_eic:
   packages_editor:
     - felupe
+    - lsapy
   packages_submitted:
   packages_reviewed:
+    - lsapy
   location: Japan
   email: tkoyama010@gmail.com
 - name: Kozo Nishida
@@ -7689,6 +7711,7 @@
   website: https://melissawm.github.io
   board: false
   contributor_type:
+    - community
     - package-guide
   packages_eic:
   packages_editor:
@@ -8179,6 +8202,7 @@
     - galassify
   packages_submitted:
   packages_reviewed:
+    - purgedcv
     - quadratik
   location: Sunnyvale
   email:
@@ -8687,6 +8711,7 @@
   website: https://slayoo.github.io/
   board: false
   contributor_type:
+    - community
     - maintainer
     - peer-review
     - peer-review-guide
@@ -9004,6 +9029,7 @@
   website:
   board: false
   contributor_type:
+    - community
     - maintainer
     - peer-review
     - peer-review-guide
@@ -9090,6 +9116,7 @@
   website:
   board: false
   contributor_type:
+    - code-contrib
     - package-guide
   packages_eic:
   packages_editor:
@@ -9430,28 +9457,37 @@
     - code-contrib
     - editor
     - eic
+    - maintainer
     - peer-review
     - peer-review-guide
     - reviewer
+    - submitting-author
     - web-contrib
   packages_eic:
     - c4dynamics
+    - clinops
+    - lsapy
     - milespy
     - nsevdx
     - phasecurvefit
     - pyhctsa
+    - pysad
     - solar-wavelength-calibration
     - tanml
+    - tsgap
   packages_editor:
     - astropy
     - blockingpy
     - c4dynamics
+    - dsigma
     - mocpy
     - piva
+    - purgedcv
     - pyhctsa
     - swiftgalaxy
     - tanml
   packages_submitted:
+    - dfcosmic
   packages_reviewed:
     - felupe
     - phasecurvefit
@@ -9474,7 +9510,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://ning.guru
+  website:
   board: false
   contributor_type:
     - maintainer
@@ -9837,6 +9873,7 @@
   website: https://galenseilis.github.io/blog/
   board: false
   contributor_type:
+    - community
     - peer-review-guide
   packages_eic:
   packages_editor:
@@ -10022,6 +10059,7 @@
   board: false
   contributor_type:
     - code-contrib
+    - package-guide
   packages_eic:
   packages_editor:
   packages_submitted:
@@ -10188,14 +10226,12 @@
   github_username: coatless
   github_image_id: 833642
   title:
-    - Editor
-    - Emeritus Editor in Chief
   sort:
   bio: 'omnipresent explorer of the unknown, fashionably caffeinated informatics
       phd, amorous cavalier. design, build, analyze. #rstats #python @tmsalab'
   organization:
   date_added: '2025-08-07'
-  editorial_board: true
+  editorial_board: false
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -10203,9 +10239,10 @@
   mastodon:
   orcidid:
   partners:
-  website: https://thecoatlessprofessor.com
+  website:
   board: false
   contributor_type:
+    - community
     - editor
     - eic
     - peer-review
@@ -10855,9 +10892,11 @@
     - reviewer
   packages_eic:
   packages_editor:
+    - clinops
   packages_submitted:
   packages_reviewed:
     - blockingpy
+    - lsapy
     - nsevdx
   location: Seattle, WA
   email: akrita.ag@gmail.com
@@ -11067,12 +11106,12 @@
 - name: Aditya P T
   github_username: adityapt
   github_image_id: 13266121
-  title:
+  title: Editor
   sort:
   bio: Principal Data Scientist
   organization: Zillow
   date_added: '2025-12-31'
-  editorial_board: false
+  editorial_board: true
   emeritus_editor: false
   advisory: false
   emeritus_advisory: false
@@ -11083,6 +11122,7 @@
   website:
   board: false
   contributor_type:
+    - editor
     - peer-review
     - reviewer
   packages_eic:
@@ -11092,6 +11132,7 @@
     - astropy
     - c4dynamics
     - nsevdx
+    - tsgap
   location: Bay Area
   email:
 - name:
@@ -11479,6 +11520,7 @@
   website: https://www.shaunagm.net
   board: true
   contributor_type:
+    - community
     - editor
     - web-contrib
   packages_eic:
@@ -11652,12 +11694,14 @@
   contributor_type:
     - maintainer
     - peer-review
+    - reviewer
     - submitting-author
   packages_eic:
   packages_editor:
   packages_submitted:
     - pyhctsa
   packages_reviewed:
+    - purgedcv
   location: School of Physics, The University of Sydney
   email:
 - name: Ben Fulcher
@@ -11933,8 +11977,11 @@
   board: false
   contributor_type:
     - editor
+    - peer-review
   packages_eic:
   packages_editor:
+    - pysad
+    - tsgap
   packages_submitted:
   packages_reviewed:
   location:
@@ -12705,4 +12752,1227 @@
     - weitsicht
   packages_reviewed:
   location: Vienna
+  email:
+- name: Alexander Panasenko
+  github_username: alex09x
+  github_image_id: 5381530
+  title:
+  sort:
+  bio: 'Systems engineer: distributed systems, low-latency market data, trading
+      infrastructure, AI runtimes & search. C++, Rust, Go, Python.'
+  organization:
+  date_added: '2026-11-16'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://prod.codes/about/
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - clinops
+    - tsgap
+  location: Los Angeles, California, United States
+  email:
+- name: Feruz Oripov
+  github_username: feruzoripov
+  github_image_id: 34165740
+  title:
+  sort:
+  bio: Graduate Researcher @ Center for Biomedical Informatics and
+      Biostatistics, University of Arizona
+  organization: '@UArizonaCB2'
+  date_added: '2026-11-16'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - tsgap
+  packages_reviewed:
+  location: Tucson, Arizona
+  email: feruzoripov@pm.me
+- name: Noah Parsons
+  github_username: Noah-Parsons
+  github_image_id: 161479672
+  title: Editor
+  sort:
+  bio:
+  organization:
+  date_added:
+  editorial_board: true
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - editor
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Evgenii Lazarev
+  github_username: eslazarev
+  github_image_id: 24864265
+  title:
+  sort:
+  bio:
+  organization: Zesty
+  date_added: '2026-11-30'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - purgedcv
+  packages_reviewed:
+  location: Tel Aviv
+  email: elazarev@gmail.com
+- name: Robert Vetter
+  github_username: robert-vetter
+  github_image_id: 111077990
+  title:
+  sort:
+  bio:
+  organization: Owner.com
+  date_added: '2026-11-30'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://rvetter.com
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dfcosmic
+  location: Berlin / San Francisco
+  email:
+- name: Aleksei Chirkunov
+  github_username: alexzerg
+  github_image_id: 33686788
+  title:
+  sort:
+  bio: CICD manager at Kyriba
+  organization: Kyriba Corp
+  date_added: '2026-11-30'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://www.linkedin.com/in/aleksei-chirkunov/
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dfcosmic
+  location: Hollywood, FL
+  email:
+- name: steve_pavo
+  github_username: stevejanssens
+  github_image_id: 98477999
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-11-30'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - dfcosmic
+  packages_reviewed:
+  location:
+  email:
+- name: Baptiste Hamon
+  github_username: baptistehamon
+  github_image_id: 119306054
+  title:
+  sort:
+  bio: 🎓 PhD Candidate | Agricultural Engineering
+  organization: University of Canterbury
+  date_added: '2026-11-30'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://www.linkedin.com/in/baptiste-hamon-75378114b
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - lsapy
+  packages_reviewed:
+  location: Christchurch (NZ)
+  email:
+- name: Saibernard Yogendran
+  github_username: Saibernard
+  github_image_id: 112599512
+  title: Editor
+  sort:
+  bio:
+  organization:
+  date_added:
+  editorial_board: true
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - editor
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dsigma
+  location:
+  email:
+- name: Ben Levine
+  github_username: bclevine
+  github_image_id: 60677145
+  title:
+  sort:
+  bio: Astrophysics PhD Candidate at Stony Brook University!
+  organization: Stony Brook University
+  date_added: '2026-12-07'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://bclevine.github.io
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - dsigma
+  location:
+  email:
+- name: Johannes U. Lange
+  github_username: johannesulf
+  github_image_id: 4167911
+  title:
+  sort:
+  bio: I’m an Astrophysicist working on Galaxies, Gravity and Cosmology.
+  organization: American University
+  date_added: '2026-12-07'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://johannesulf.github.io/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - dsigma
+  packages_reviewed:
+  location: Washington, DC
+  email: jlange@american.edu
+- name: Song Huang
+  github_username: dr-guangtou
+  github_image_id: 7539807
+  title:
+  sort:
+  bio: I am an associate professor of astrophysics at Tsinghua University in
+      China and the Project Scientist for the 6.5m MUST Project. Love
+      galaxies!
+  organization: Tsinghua University
+  date_added: '2026-12-07'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter: dr_guangtou
+  mastodon:
+  orcidid:
+  partners:
+  website: https://dr-guangtou.github.io/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - dsigma
+  packages_reviewed:
+  location: Beijing, China
+  email:
+- name: Matthew Feickert
+  github_username: matthewfeickert
+  github_image_id: 5142394
+  title:
+  sort:
+  bio: Research scientist in high energy physics and data science at
+      University of Wisconsin-Madison working on LHC physics with the ATLAS
+      experiment and IRIS-HEP.
+  organization: University of Wisconsin-Madison
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter: HEPfeickert
+  mastodon:
+  orcidid:
+  partners:
+  website: https://www.matthewfeickert.com/
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Lafayette, Colorado
+  email: matthew.feickert@cern.ch
+- name:
+  github_username: Mololola
+  github_image_id: 187217462
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Benoît Wygas
+  github_username: bewygs
+  github_image_id: 97663334
+  title:
+  sort:
+  bio:
+  organization: Orano
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Paris, France
+  email:
+- name: Toby Dylan Hocking
+  github_username: tdhock
+  github_image_id: 932850
+  title:
+  sort:
+  bio:
+  organization: Université de Sherbrooke
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://tdhock.github.io
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Sherbrooke, Québec, Canada
+  email: toby.hocking@r-project.org
+- name: Roberto Pocas Leitao
+  github_username: Humanberto
+  github_image_id: 114503300
+  title:
+  sort:
+  bio:
+  organization: Humanberto
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://www.humanberto.com/
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: San Diego
+  email:
+- name: Dimas D. Angga
+  github_username: dimasd-angga
+  github_image_id: 184592692
+  title:
+  sort:
+  bio: Senior Full-Stack · Flutter · React Native · Next.js · Go · PHP/Laravel
+      · C#/.NET · PostgreSQL · Fintech · Web3 · SaaS · 8 yrs · 🇮🇩
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Indonesia
+  email:
+- name:
+  github_username: sborx12
+  github_image_id: 213525933
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Alex Armstrong
+  github_username: alexarmstrongvi
+  github_image_id: 10343299
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name:
+  github_username: gchambers11
+  github_image_id: 67167140
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Eric Dill
+  github_username: ericdill
+  github_image_id: 6223243
+  title:
+  sort:
+  bio: Principal Engineer at Anaconda. Emeritus @conda-forge.
+  organization: '@conda-forge @anaconda'
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://www.linkedin.com/pub/eric-dill/41/1b2/b48/
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: NC
+  email:
+- name: Susanna Maugeri
+  github_username: susannamau
+  github_image_id: 95857629
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name:
+  github_username: eleni-tkm
+  github_image_id: 68957419
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Nikita Anand
+  github_username: nikitaanand16
+  github_image_id: 46649840
+  title:
+  sort:
+  bio: Senior Software Engineer specializing in high-throughput distributed
+      systems and low-latency infrastructure.At Bloomberg, I lead reliability
+      and performance
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name:
+  github_username: kenty002
+  github_image_id: 161883477
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name:
+  github_username: chatniko
+  github_image_id: 45994556
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Vladimir Slavov
+  github_username: vladimir-slavov-iob
+  github_image_id: 99480713
+  title:
+  sort:
+  bio: Lawyer & Programmer. I like automating legal and compliance stuff.
+      Certified AWS AI Practitioner.
+  organization: Bosch
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Sofia
+  email:
+- name: Wahaj Masood
+  github_username: wahajmasood
+  github_image_id: 54262736
+  title:
+  sort:
+  bio:
+  organization: Ingenious Creations
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Salkutsan Aleksey
+  github_username: kernelpanic888
+  github_image_id: 48477233
+  title:
+  sort:
+  bio: SRE
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://chertogi-razuma-research.kernelpanic888.chatgpt.site
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: ramiz
+  github_username: rmz-oz
+  github_image_id: 262968088
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Adrian Diez Cuadrado
+  github_username: Adiezc
+  github_image_id: 283733714
+  title:
+  sort:
+  bio: GTM Analyst @ Prismos. Founder & Project Lead of Neo Institute Europa.
+  organization: Prismos
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://adriandiezcuadrado.com
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Europe
+  email:
+- name: Ruben Arts
+  github_username: ruben-arts
+  github_image_id: 12893423
+  title:
+  sort:
+  bio: Building Pixi @prefix-dev
+  organization: '@prefix-dev'
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter: rarts_ruby
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Cuijk
+  email: ruben.arts@pm.me
+- name: Simon van Lierde
+  github_username: simonvanlierde
+  github_image_id: 90462640
+  title:
+  sort:
+  bio: Research software engineer and PhD candidate at CML, Leiden University.
+      I build open software and data infrastructure for industrial ecology.
+  organization: '@CMLPlatform'
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://simonvanlierde.com
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: The Hague, The Netherlands
+  email:
+- name: Geoff Cureton
+  github_username: gpcureton
+  github_image_id: 3578659
+  title:
+  sort:
+  bio: Data Engineer and Software Applications Developer
+  organization: Cooperative Institute for Meteorological Satellite Studies,
+      UW-Madison
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://cimss.ssec.wisc.edu/
+  board: false
+  contributor_type:
+    - package-guide
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Madison, Wisconsin, USA
+  email:
+- name: Hari Prakash Vel Murugan
+  github_username: hariprakash619
+  github_image_id: 14228793
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - code-contrib
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Toshio Kuratomi
+  github_username: abadger
+  github_image_id: 209242
+  title:
+  sort:
+  bio: Free Software HackerAppalachian Trail Thru-Hiker
+  organization: Red Hat
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://anonbadger.wordpress.com/
+  board: false
+  contributor_type:
+    - code-contrib
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Granite Bay, CA
+  email: a.badger@gmail.com
+- name:
+  github_username: endlesslupita
+  github_image_id: 6325722
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - community
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Toby Hodges
+  github_username: tobyhodges
+  github_image_id: 9694524
+  title:
+  sort:
+  bio: Director of Curriculum @carpentries
+  organization: 'The Carpentries: @carpentries'
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - community
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location: Leimen, Germany
+  email: tbyhdgs@gmail.com
+- name: Harshita Tanksali
+  github_username: tankasaliharshita
+  github_image_id: 158988940
+  title:
+  sort:
+  bio: 👋 Hello there! I'm Harshita, a Senior Research Specialist and a data
+      professional with 5 years of experience in data science / analytics
+  organization: Syracuse University
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - community
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+  location:
+  email:
+- name: Andrei Shcherbinin
+  github_username: Arcry
+  github_image_id: 25818182
+  title:
+  sort:
+  bio:
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - pysad
+  location:
+  email:
+- name: Jack L
+  github_username: j45856021-dev
+  github_image_id: 259477747
+  title:
+  sort:
+  bio: Physical AI, Post-Training RL , Inference, GPU Infra.
+  organization:
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - pysad
+  location: Bellevue, WA, United States
+  email:
+- name: Selim Firat Yilmaz
+  github_username: selimfirat
+  github_image_id: 13938178
+  title:
+  sort:
+  bio: AI Researcher
+  organization: American Express
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://selimfirat.github.io
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - pysad
+  packages_reviewed:
+  location: London, UK
+  email: yilmazselimfirat@gmail.com
+- name: Jonathan Simantzik
+  github_username: simanjo
+  github_image_id: 82642377
+  title:
+  sort:
+  bio:
+  organization: Hochschule Furtwangen
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website:
+  board: false
+  contributor_type:
+    - peer-review
+    - reviewer
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+  packages_reviewed:
+    - clinops
+  location: Villingen-Schwenningen
+  email:
+- name: Chaitanya Krishna Kasaraneni
+  github_username: chaitanyakasaraneni
+  github_image_id: 24287691
+  title:
+  sort:
+  bio:
+  organization: Egen
+  date_added: '2026-12-15'
+  editorial_board: false
+  emeritus_editor: false
+  advisory: false
+  emeritus_advisory: false
+  twitter:
+  mastodon:
+  orcidid:
+  partners:
+  website: https://ckasaraneni.com/
+  board: false
+  contributor_type:
+    - maintainer
+    - peer-review
+    - submitting-author
+  packages_eic:
+  packages_editor:
+  packages_submitted:
+    - clinops
+  packages_reviewed:
+  location: Chicago, IL
   email:
