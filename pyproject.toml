@@ -38,10 +38,12 @@ readme = "README.md"
 license = { text = "MIT" }
 
 [project.optional-dependencies]
+# Sphinx 9.2 supports Docutils 0.23 and requires Python 3.13 or newer.
 docs = [
-    "pydata-sphinx-theme",
-    "sphinx",
-    "sphinx-autosummary-accessors",
+    "pydata-sphinx-theme; python_version >= '3.13'",
+    "sphinx>=9.2; python_version >= '3.13'",
+    "sphinx-autosummary-accessors; python_version >= '3.13'",
+    "docutils>=0.23.1; python_version >= '3.13'",
 ]
 dev = [
     "black",
