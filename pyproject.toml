@@ -38,12 +38,14 @@ readme = "README.md"
 license = { text = "MIT" }
 
 [project.optional-dependencies]
-# Sphinx 9.2 supports Docutils 0.23 and requires Python 3.13 or newer.
+# docutils is listed only to set a security floor (CVE-2026-144963, CVE-2026-144966).
+# Docutils 0.23 needs Sphinx >= 9.2, which needs Python >= 3.13. Drop the markers once
+# requires-python is >= 3.13.
 docs = [
     "pydata-sphinx-theme; python_version >= '3.13'",
     "sphinx>=9.2; python_version >= '3.13'",
     "sphinx-autosummary-accessors; python_version >= '3.13'",
-    "docutils>=0.23.1; python_version >= '3.13'",
+    "docutils>=0.23.2; python_version >= '3.13'",
 ]
 dev = [
     "black",

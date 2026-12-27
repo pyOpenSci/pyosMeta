@@ -680,7 +680,7 @@ docs = [
 requires-dist = [
     { name = "black", marker = "extra == 'dev'" },
     { name = "click" },
-    { name = "docutils", marker = "python_full_version >= '3.13' and extra == 'docs'", specifier = ">=0.23.1" },
+    { name = "docutils", marker = "python_full_version >= '3.13' and extra == 'docs'", specifier = ">=0.23.2" },
     { name = "feedparser" },
     { name = "flake8", marker = "extra == 'dev'" },
     { name = "pre-commit", marker = "extra == 'dev'" },
