@@ -79,8 +79,8 @@ def main():
             all_contribs[gh_user].add_unique_value("contributor_type", key)
 
     if update_all:
-        for user in tqdm(all_contribs.keys(), dec="Updating all user info"):
-            tqdm.write("Updating all user info from github for {user}")
+        for user in tqdm(all_contribs.keys(), desc="Updating all user info"):
+            tqdm.write(f"Updating all user info from github for {user}")
             new_gh_data = process_contribs.return_user_info(user)
 
             # TODO: turn this into a small update method
