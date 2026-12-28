@@ -126,7 +126,7 @@ class UrlValidatorMixin:
                 url = url.replace("http://", "https://")
             elif not url.startswith("http"):
                 logger.warning(
-                    "Oops, missing http protocol for {url}, adding it"
+                    f"Oops, missing http protocol for {url}, adding it"
                 )
                 url = "https://" + url
         if check_url(url=url):
