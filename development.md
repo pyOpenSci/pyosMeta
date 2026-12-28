@@ -356,6 +356,21 @@ run-no-cov = "run-coverage --no-cov"
 run-report = "run-coverage --cov-report=xml:coverage.xml"
 ```
 
+## Build the documentation
+
+With Hatch and Python 3.13 installed, run this from the repo root:
+
+```console
+hatch run docs:build
+```
+
+Hatch installs the `docs` extra and builds the Sphinx documentation.
+Open `docs/_build/html/index.html` in a browser to preview it.
+
+GitHub Actions checks the build on pull requests and publishes it to GitHub
+Pages on pushes to `main`. To enable publishing, select **GitHub Actions**
+under **Settings → Pages → Build and deployment → Source** in the repository.
+
 ## pyosMeta build
 
 pyosMeta uses `hatchling` as its build backend.
