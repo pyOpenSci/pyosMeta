@@ -8,7 +8,9 @@ from pyosmeta.cli import update_contributors
 def test_update_all_refreshes_every_contributor(mocker, tmp_path, monkeypatch):
     """`--update` fetches GitHub data again for people already listed."""
     monkeypatch.chdir(tmp_path)
-    monkeypatch.setattr(sys, "argv", ["update-contributors", "--update", "all"])
+    monkeypatch.setattr(
+        sys, "argv", ["update-contributors", "--update", "all"]
+    )
     mocker.patch.object(
         update_contributors,
         "open_yml_file",
