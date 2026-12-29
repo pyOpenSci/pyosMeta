@@ -92,6 +92,13 @@ run-coverage = "pytest --cov-config=pyproject.toml --cov=pyosmeta --cov=tests/*"
 run-no-cov = "run-coverage --no-cov"
 run-report = "run-coverage --cov-report=xml:coverage.xml"
 
+[tool.hatch.envs.docs]
+python = "3.13"
+features = ["docs"]
+
+[tool.hatch.envs.docs.scripts]
+build = "sphinx-build -M html docs docs/_build"
+
 
 ### Tool configuration ###
 
