@@ -10,17 +10,6 @@ from pyosmeta.models.base import GhMeta
 
 
 @pytest.fixture
-def mock_github_token(monkeypatch):
-    """Fixture to create a mock token - i don't believe this
-    is working as expected either."""
-    # Generate a random token
-    random_token = secrets.token_hex(16)
-
-    # Mocking the GitHub token in the environment variable
-    monkeypatch.setenv("GITHUB_TOKEN", random_token)
-
-
-@pytest.fixture
 def mock_github_teams_token(monkeypatch):
     """Set a mock GITHUB_TOKEN_TEAMS in the environment."""
     monkeypatch.setenv("GITHUB_TOKEN_TEAMS", secrets.token_hex(16))
@@ -198,6 +187,7 @@ def test_api_endpoint_with_invalid_dates(after_date, expected_url):
         assert github_api.api_endpoint == expected_url
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_user_info_successful(mocker, ghuser_response):
     """Test that an expected response returns properly"""
 
@@ -212,6 +202,7 @@ def test_get_user_info_successful(mocker, ghuser_response):
     assert user_info == ghuser_response
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_user_info_bad_credentials(mocker):
     """Test that a value error is raised when the GH token is not
     valid."""
@@ -262,6 +253,7 @@ def rest_repo_response():
     }
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_successful(mocker, rest_repo_response):
     """Test that a 200 response is normalized to GhMeta-compatible keys."""
     mock_response = mocker.Mock()
@@ -287,6 +279,7 @@ def test_get_metrics_rest_successful(mocker, rest_repo_response):
     }
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_normalizes_empty_homepage(
     mocker, rest_repo_response
 ):
@@ -305,6 +298,7 @@ def test_get_metrics_rest_normalizes_empty_homepage(
     assert metrics["documentation"] is None
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_not_found(mocker, caplog):
     """Test that a 404 response returns None and logs a warning."""
     mock_response = mocker.Mock()
@@ -322,6 +316,7 @@ def test_get_metrics_rest_not_found(mocker, caplog):
     assert "Repository not found" in caplog.text
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_forbidden_permission_denied(mocker, caplog):
     """Test that a 403 without an exhausted rate limit (e.g. a private or
     blocked repo) returns None and logs a warning, without raising."""
@@ -342,6 +337,7 @@ def test_get_metrics_rest_forbidden_permission_denied(mocker, caplog):
     assert "Forbidden" in caplog.text
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_forbidden_rate_limit_exhausted(mocker):
     """Test that a 403 with X-RateLimit-Remaining: 0 raises GitHubAPIError
     instead of being treated as a single-package failure."""
@@ -362,6 +358,7 @@ def test_get_metrics_rest_forbidden_rate_limit_exhausted(mocker):
         )
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_unauthorized(mocker):
     """Test that a 401 raises GitHubAPIError instead of being treated
     as a single-package failure."""
@@ -377,6 +374,7 @@ def test_get_metrics_rest_unauthorized(mocker):
         )
 
 
+@pytest.mark.usefixtures("mock_github_token")
 def test_get_metrics_rest_unexpected_error(mocker, caplog):
     """Test that an unexpected status code returns None and logs a warning."""
     mock_response = mocker.Mock()

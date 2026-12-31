@@ -12,6 +12,12 @@ DATA_DIR = Path(__file__).parent / "data"
 
 
 @pytest.fixture
+def mock_github_token(monkeypatch):
+    """Keep mocked GitHub requests independent of the caller's environment."""
+    monkeypatch.setenv("GITHUB_TOKEN", "test-token")
+
+
+@pytest.fixture
 def ghuser_response():
     """This is the initial GitHub response. I changed the username to
     create this object"""
