@@ -648,7 +648,7 @@
   mastodon:
   orcidid: 0000-0003-2843-6044
   partners:
-  website: https://orcid.org/0000-0003-2843-6044
+  website:
   board: false
   contributor_type:
     - community
@@ -3811,7 +3811,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0001-6628-8033
+  website:
   board: false
   contributor_type:
     - guidebook-contrib
@@ -5101,7 +5101,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0002-8999-9003
+  website:
   board: false
   contributor_type:
     - maintainer
@@ -5455,7 +5455,7 @@
   mastodon:
   orcidid:
   partners:
-  website: https://orcid.org/0000-0001-6127-795X
+  website:
   board: false
   contributor_type:
     - maintainer
@@ -10868,7 +10868,7 @@
   packages_reviewed:
   location: Islamabad, Pakistan
   email: syedali.b@outlook.com
-- name: Akrita
+- name: Akrita Agarwal
   github_username: akritaag
   github_image_id: 2558622
   title: Editor
@@ -11103,7 +11103,7 @@
   packages_reviewed:
   location: Spain
   email:
-- name: Aditya P T
+- name: Aditya Puttaparthi Tirumala
   github_username: adityapt
   github_image_id: 13266121
   title: Editor
@@ -11873,7 +11873,7 @@
     - tanml
   location: New York, NY
   email:
-- name:
+- name: Anabel Tan
   github_username: anabeltan
   github_image_id: 260771263
   title:
@@ -13106,7 +13106,7 @@
       University of Wisconsin-Madison working on LHC physics with the ATLAS
       experiment and IRIS-HEP.
   organization: University of Wisconsin-Madison
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13132,7 +13132,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13158,7 +13158,7 @@
   sort:
   bio:
   organization: Orano
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13184,7 +13184,7 @@
   sort:
   bio:
   organization: Université de Sherbrooke
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13210,7 +13210,7 @@
   sort:
   bio:
   organization: Humanberto
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13237,7 +13237,7 @@
   bio: Senior Full-Stack · Flutter · React Native · Next.js · Go · PHP/Laravel
       · C#/.NET · PostgreSQL · Fintech · Web3 · SaaS · 8 yrs · 🇮🇩
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13263,7 +13263,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13289,7 +13289,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13315,7 +13315,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13341,7 +13341,7 @@
   sort:
   bio: Principal Engineer at Anaconda. Emeritus @conda-forge.
   organization: '@conda-forge @anaconda'
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13367,7 +13367,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13393,7 +13393,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13421,7 +13421,7 @@
       systems and low-latency infrastructure.At Bloomberg, I lead reliability
       and performance
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13447,7 +13447,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13473,7 +13473,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13500,7 +13500,7 @@
   bio: Lawyer & Programmer. I like automating legal and compliance stuff.
       Certified AWS AI Practitioner.
   organization: Bosch
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13526,7 +13526,7 @@
   sort:
   bio:
   organization: Ingenious Creations
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13552,7 +13552,7 @@
   sort:
   bio: SRE
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13578,7 +13578,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13604,7 +13604,7 @@
   sort:
   bio: GTM Analyst @ Prismos. Founder & Project Lead of Neo Institute Europa.
   organization: Prismos
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13630,7 +13630,7 @@
   sort:
   bio: Building Pixi @prefix-dev
   organization: '@prefix-dev'
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13657,7 +13657,7 @@
   bio: Research software engineer and PhD candidate at CML, Leiden University.
       I build open software and data infrastructure for industrial ecology.
   organization: '@CMLPlatform'
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13684,7 +13684,7 @@
   bio: Data Engineer and Software Applications Developer
   organization: Cooperative Institute for Meteorological Satellite Studies,
       UW-Madison
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13710,7 +13710,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13736,7 +13736,7 @@
   sort:
   bio: Free Software HackerAppalachian Trail Thru-Hiker
   organization: Red Hat
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13762,7 +13762,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13788,7 +13788,7 @@
   sort:
   bio: Director of Curriculum @carpentries
   organization: 'The Carpentries: @carpentries'
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13815,7 +13815,7 @@
   bio: 👋 Hello there! I'm Harshita, a Senior Research Specialist and a data
       professional with 5 years of experience in data science / analytics
   organization: Syracuse University
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13841,7 +13841,7 @@
   sort:
   bio:
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13869,7 +13869,7 @@
   sort:
   bio: Physical AI, Post-Training RL , Inference, GPU Infra.
   organization:
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13897,7 +13897,7 @@
   sort:
   bio: AI Researcher
   organization: American Express
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13926,7 +13926,7 @@
   sort:
   bio:
   organization: Hochschule Furtwangen
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
@@ -13954,7 +13954,7 @@
   sort:
   bio:
   organization: Egen
-  date_added: '2026-12-15'
+  date_added: '2027-01-01'
   editorial_board: false
   emeritus_editor: false
   advisory: false
