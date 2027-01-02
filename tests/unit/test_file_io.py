@@ -2,7 +2,12 @@ import pickle
 
 import pytest
 
-from pyosmeta.file_io import _list_to_dict, create_paths, load_pickle
+from pyosmeta.file_io import (
+    _list_to_dict,
+    create_paths,
+    export_yaml,
+    load_pickle,
+)
 
 
 @pytest.fixture
@@ -47,3 +52,12 @@ def test_create_paths_multiple_repos():
         "https://raw.githubusercontent.com/pyOpenSci/pyos-repo2/main/.all-contributorsrc",
     ]
     assert result == expected
+
+
+def test_export_yaml_does_not_wrap_long_strings(tmp_path):
+    bio = "word " * 40 + "end"
+    out = tmp_path / "contributors.yml"
+    export_yaml(out, [{"name": "x", "bio": bio}])
+    text = out.read_text()
+    assert f"bio: {bio}\n" in text
+    assert not any(line != line.rstrip() for line in text.splitlines())
